@@ -6,3 +6,14 @@ The technological presentation methods that are described above and in the pitch
 For example:
 * VR glasses can be turned into a wall projection
 * The holograms will firstly be tested with a hard plastic ‘pyramid’ (see picture). If this isn’t clear enough or just doesn’t work, I have found an alternate technique to recreate holograms with projecting on thule (or even linen)? I’ll test this all thoroughly.
+
+# Content List
+* Hard Plastic for Holograms
+* 2  Screens
+* (1 or 2) VR glass(es)
+* 1 Narrator
+* Flax/Linen products
+* Flax Bales
+* (Some flax machinery?)
+* Power cords
+
