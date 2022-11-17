@@ -17,3 +17,10 @@ For example:
 * (Some flax machinery?)
 * Power cords
 
+# Design Style
+[Design Style on Pinterest](https://www.pinterest.com/MBoeckaert/bap-vr-animation/)
+
+# Visiting Texture
+As a last part of my research, I visited the Texture Flax Museum in Kortrijk. The first floor showed how linen is made, what present purposes it has today. On the second floor, the tale of flax around Kortrijk was told, showcasing flax machinery through the years. Here and there I learned some small interesting fun facts about flax as well.
+
+
