@@ -38,3 +38,5 @@ Querna, the local circle of the town showed us their (digital) archive. This pla
 During the week I asked the client for some phone numbers/contact details to get my journey really going. 
 Chris verschaeve: ...
 Wilfried Dujardin: A voice I'll be using to tell the story of the flax process. 
+
+# Hologram Design Experiments
