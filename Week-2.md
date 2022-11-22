@@ -40,3 +40,5 @@ Chris verschaeve: ...
 Wilfried Dujardin: A voice I'll be using to tell the story of the flax process. 
 
 # Hologram Design Experiments
+I've done my first tests on how to make a hologram. Took an old cd case and cut four pieces from it, put them together like a pyramid and taped it together. Afterwards I took something I made digitally with a black background, placed it like a square facing inwards in premiere pro so it would project on every face of the pyramid. 
+As a second test I made a carton construction with the plastic of a fresh bag, but that plastic would show the projection well. I placed another side of a cd case on it and the projection worked perfect. So from the moment I know the screen size that will be available for the installation I can start building my hologram constuction.
