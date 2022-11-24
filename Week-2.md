@@ -11,11 +11,15 @@ The technological presentation methods that are described above and in the pitch
 
 # Content List
 * Hard Plastic for Holograms
+* A Narrator
 * 2  Screens
 * (1 or 2) VR glass(es)
 * 1 Narrator
 * Flax/Linen products
 * Flax Bales
+* Flax Waste
+* Archive Photos
+* Display Rack
 * (Some flax machinery?)
 * Power cords
 
