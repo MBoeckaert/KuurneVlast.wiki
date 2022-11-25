@@ -15,5 +15,14 @@ Thanks to the research I've done earlier, I know the different steps that turn f
 Next week I have a meeting with an inhabitant in Kuurne, whom I've been told has a great voice and is willing to be my narrator in the story. So for this week it's very important to write this story down, so everything will run fluent next monday. It's also an important step in my motion process. When the script is finished I can start making a storyboard, which will be the foundation for the video. 
 
 # Visit Flaxfarm 
+Last week I contacted Mr. Kris Verschaeve if it was possible to visit him because the client told me that he and his family own a flax rotary. Kris gave me a tour in the old rotary, showing all the old machinery and explained everything they did. It was very interesting to see how it looked in real life. At the end, he also told me that when I know what I need for my presentation in the vicary I could contact him to lend some machines and old flax.
+
+# Client Meeting
+This week was the first real individual consult I had with Saraï, I guided her through my second pitch and told her how far I was in the process. She also asked me some practical questions and expressed some thoughts that I have to keep in mind. 
+For example:
+* For the present part, don't forget the dollar bill fact because the people of Kuurne are really proud of that fact!
+* For the future, it's good that I already know the upcoming trends but try to figure out other possibilities when talking to experts.
+* Make sure that wires etc. are hidden or are fixed so people won't trip over it and that the room will look clean and not fully wired up.
+
 
 
