@@ -27,3 +27,6 @@ For example:
 
 # Continue 3D Modelling
 The focus for now lies on the 'second scene' of the 360-video as it will take place on an old farm and will normally needs the most modelling. I've searched for some old farm photo references to start the modelling.
+
+# Voice Over Video
+I've planned a (the first?) meeting in the beginning of week 4 with a local of Kuurne whom I've been told got a nice narrator voice. The script should be finished. We'll see how the upcoming session will turn out and look if it needs another one in the near future. 
