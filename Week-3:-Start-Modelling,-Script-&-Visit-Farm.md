@@ -25,4 +25,5 @@ For example:
 * Make sure that wires etc. are hidden or are fixed so people won't trip over it and that the room will look clean and not fully wired up.
 
 
-
+# Continue 3D Modelling
+The focus for now lies on the 'second scene' of the 360-video as it will take place on an old farm and will normally needs the most modelling. I've searched for some old farm photo references to start the modelling.
