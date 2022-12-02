@@ -12,4 +12,7 @@ During our weekly wednesday meeting, the mayor asked us to look for or come up w
 During this meeting I updated Saraï about my progress for the 360-video, the narrator meeting, etc. When I told her I was using Hoeve Vandewalle as a reference for my farm, she said that it would actually be more interesting to use an old farm where there used to be real flax activity like Hoeve Verschaeve.
 
 # 3D Modelling
-I'll need to readjust my farm and model the farm more like Hoeve Verschaeve, its location is also perfect to combine it with my first scene as it's next to the Leie.
+I'll need to readjust my farm and model the farm more like Hoeve Verschaeve, its location is also perfect to combine it with my first scene as it's next to the Leie. So both scene are now lying next to each other, the meadow and farm are now lying next to the river Leie and my world is 'closed' with a tree line.
+
+# Storyboard
+As I feel that my modelling is now running at the end, I finally started creating a storyboard. I grabbed the flax-to-linnen story next to me and started drawing some shots in Low fidelity style.
