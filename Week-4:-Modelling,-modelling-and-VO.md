@@ -14,5 +14,3 @@ During this meeting I updated Saraï about my progress for the 360-video, the na
 # 3D Modelling
 I'll need to readjust my farm and model the farm more like Hoeve Verschaeve, its location is also perfect to combine it with my first scene as it's next to the Leie. So both scene are now lying next to each other, the meadow and farm are now lying next to the river Leie and my world is 'closed' with a tree line.
 
-# Storyboard
-As I feel that my modelling is now running at the end, I finally started creating a storyboard. I grabbed the flax-to-linnen story next to me and started drawing some shots in Low fidelity style.
