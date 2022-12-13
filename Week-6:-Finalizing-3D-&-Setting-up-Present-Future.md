@@ -8,4 +8,4 @@ Due to the problem above, I've decided to break down the rendering process into 
 Last week during the consult with Saraï, I got permission to buy some plexi glass so now I can also start building the hologram. For this process I'm aided by my father in law, who helps me in the construction of the hologram. The first test with the actual screen looks already promising. I also need to start preparing my images that I want to use. 
 
 # Visits Companies Kuurne
-I'm going to visit some other companies in Kuurne to (hopefully) get some extra things that can improve the 'present' pillar for the exhibition. I've alread got an agreement from Roterij Verschaeve that I can use some old flax and maybe some tools that can be displayed. 
+I'm going to visit some other companies in Kuurne to (hopefully) get some extra things that can improve the 'present' pillar for the exhibition. I've alread got an agreement from Roterij Verschaeve that I can use some old flax and maybe some tools that can be displayed. Vervaeke fibre and Vanhauwaert machines were difficult to reach last week but I'll try to visit them and get someone to speak with me.
