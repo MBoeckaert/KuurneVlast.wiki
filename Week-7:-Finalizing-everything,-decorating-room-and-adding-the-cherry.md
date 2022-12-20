@@ -14,3 +14,6 @@ As the deadline is slowly approaching, so is the jury and for that moment I'll n
 To finalize the project I still need to do some 'smaller' stuff. 
 I've selected some photos from the archive that will display the flax to linen process so when people chose not to put on the VR-glasses they have still some visuals that they can watch. Those printed photos will also be laminated as a layer of protection that they don't rip during the exhibition.
 Two big A3 papers with some explanatory texts will also be hung against the wall (past and future) as they will give the visitor some more info. Because just placing a VR-glass on a chair doesn't say much, the same goes for the hologram as it isn't a medium that invites people to read big texts.
+
+# Collecting Render files
+Starting on Wednesday at midday I'll start collecting the rendered folders from the people who I've asked to render for me (3 people in total). So I can do the video editing on wednesday evening and turn everything in on time. 
