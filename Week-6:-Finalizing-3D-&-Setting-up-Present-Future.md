@@ -18,5 +18,5 @@ The installation is going quite well. The pyramid is built as is the hologram co
 # Collecting Deliverables
 I started gathering all my sourcefiles into 1 file so I just need to compress wednesday when I want to hand ini the project. Doing this also gave me a better overview of some small things that still need to be done. (e.g. printing some archive photos, writing explanatory texts for visitors,...)
 
-# Content Present + Future
+# Content Present 
 As the 3D modelling, animations and rendering took more time then expected, I started making some wireframes for the present part. Here I used the logo and the background that we received from the visual designer that works for Kuurne but gave it some personal touches and my own layout. 
